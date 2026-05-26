@@ -1,16 +1,19 @@
 {
-  "name": "Coffee Shop App",
-  "short_name": "CoffeeApp",
+  "name": "Espresso Lab Coffee Shop",
+  "short_name": "EspressoLab",
+  "description": "Hızlı kahve siparişi ve dijital sadakat kartı uygulaması.",
   "start_url": "index.html",
   "display": "standalone",
   "background_color": "#f7f4eb",
   "theme_color": "#6f4e37",
   "orientation": "portrait",
+  "categories": ["food", "shopping"],
   "icons": [
     {
       "src": "https://cdn-icons-png.flaticon.com/512/924/924514.png",
       "type": "image/png",
-      "sizes": "512x512"
+      "sizes": "512x512",
+      "purpose": "any maskable"
     }
   ]
 }
